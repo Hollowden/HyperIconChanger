@@ -1,0 +1,2 @@
+-keep class com.hypericon.changer.** { *; }
+-dontwarn top.yukonga.miuix.**

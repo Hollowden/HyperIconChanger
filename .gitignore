@@ -1,0 +1,22 @@
+# 本地签名与密钥（禁止提交）
+*.jks
+*.keystore
+signing.properties
+
+# Android / Gradle 构建产物与本地环境
+local.properties
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE 配置
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 外框圆角图标轮廓 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.22"
+        android:pathData="M34,26 L74,26 C78.4,26 82,29.6 82,34 L82,74 C82,78.4 78.4,82 74,82 L34,82 C29.6,82 26,78.4 26,74 L26,34 C26,29.6 29.6,26 34,26 Z" />
+    <!-- 四个圆角网格块 + 星标，象征自定义图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,34 L48,34 C50.2,34 52,35.8 52,38 L52,50 C52,52.2 50.2,54 48,54 L36,54 C33.8,54 32,52.2 32,50 L32,38 C32,35.8 33.8,34 36,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.85"
+        android:pathData="M60,34 L72,34 C74.2,34 76,35.8 76,38 L76,50 C76,52.2 74.2,54 72,54 L60,54 C57.8,54 56,52.2 56,50 L56,38 C56,35.8 57.8,34 60,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.85"
+        android:pathData="M36,58 L48,58 C50.2,58 52,59.8 52,62 L52,74 C52,76.2 50.2,78 48,78 L36,78 C33.8,78 32,76.2 32,74 L32,62 C32,59.8 33.8,58 36,58 Z" />
+    <path
+        android:fillColor="#FFE066"
+        android:pathData="M66,57 L68.6,63.4 L75,66 L68.6,68.6 L66,75 L63.4,68.6 L57,66 L63.4,63.4 Z" />
+</vector>
